@@ -1,0 +1,5 @@
+{
+  "name": "PortAI - Migration Assistant",
+  "description": "An intelligent AI assistant designed to help developers migrate legacy applications to a modern React, TypeScript, and Tailwind stack. It analyzes code snippets and generates detailed migration plans.",
+  "requestFramePermissions": []
+}
